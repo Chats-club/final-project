@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "email": "nguyenducminhvn2026@gmail.com",
+      "password": "$2a$10$hWbAIiHwIEHM2GHNZNHWvufscqHXgww7.jZmaJG2QSgu4aLGvX7oi",
+      "id": 1
+    },
+    {
+      "email": "minhminh@gmail.com",
+      "password": "$2a$10$eEdWdp6D88nE9Tn2Zdsth.uNQxiFd3NyBOVFBwd0IJEUGZ8R3GR..",
+      "id": 2
+    }
+  ],
+  "p1-jackpot": [
+    {
+      "date": "03/04",
+      "jackpot": "Rank 4",
+      "machine": "060303",
+      "amount": "$37,702.01"
+    },
+    {
+      "date": "03/04",
+      "jackpot": "Rank 8",
+      "machine": "030304",
+      "amount": "$5,245.06"
+    },
+    {
+      "date": "03/04",
+      "jackpot": "Rank 8",
+      "machine": "050502",
+      "amount": "$5,237.00"
+    },
+    {
+      "date": "03/04",
+      "jackpot": "Rank 7",
+      "machine": "030106",
+      "amount": "$10,705.77"
+    },
+    {
+      "date": "02/04",
+      "jackpot": "Rank 8",
+      "machine": "050804",
+      "amount": "$5,490.90"
+    },
+    {
+      "date": "02/04",
+      "jackpot": "Rank 6 vip A",
+      "machine": "060303",
+      "amount": "$83,822.87"
+    },
+    {
+      "date": "01/04",
+      "jackpot": "Rank 7",
+      "machine": "030306",
+      "amount": "$10,509.91"
+    },
+    {
+      "date": "31/03",
+      "jackpot": "Rank 7",
+      "machine": "030105",
+      "amount": "$10,332.72"
+    },
+    {
+      "date": "31/03",
+      "jackpot": "Rank 8",
+      "machine": "020302",
+      "amount": "$5,851.34"
+    }
+  ],
+  "machine-win": [],
+  "link-jackpot": []
+}

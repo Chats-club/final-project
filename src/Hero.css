@@ -1,0 +1,88 @@
+.banner {
+  color:tomato;
+  font-size: 42px;
+  font-weight: bolder;
+}
+.banner::before {
+  content: "INTERNATIONAL TOURIST CLUB";
+  display:block;
+  width: 0;
+  color: #0d6efd;
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 4s steps(30) forwards;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 50%;
+    color: tomato;
+   
+   
+  }
+}
+p {
+  margin: 0 auto;
+  color: darkgreen;
+  font-size: 24px;
+  font-weight: light;
+}
+
+.hero {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+}
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  opacity: 0.5;
+}
+h3 {
+  font-weight: light;
+}
+.footer-hero {
+  width: 100%;
+}
+.text-primary {
+  text-shadow:
+    0 0 10px #0d6efd,
+    0 0 20px #0d6efd;
+}
+
+.text-success {
+  text-shadow:
+    0 0 10px #198754,
+    0 0 20px #198754;
+}
+.vip {
+  margin-top: 40px;
+}
+.custom-card .ant-card-meta-title {
+  color: tomato; /* màu chữ */
+  font-size: 20px; /* size */
+  font-weight: 700; /* đậm */
+  text-align: center; /* căn giữa */
+  animation: typing 10s steps(10) forwards;
+  background-color:beige;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+    font-weight: bolder;
+  }
+}
